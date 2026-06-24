@@ -1,0 +1,43 @@
+/* ========================================
+   SALES STYLES
+   ======================================== */
+
+.sales-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.summary-card h3 {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    margin-bottom: 0.5rem;
+}
+
+.summary-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.doc-badge {
+    display: inline-block;
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.doc-factura { background: rgba(99, 102, 241, 0.1); color: var(--primary); }
+.doc-boleta { background: rgba(16, 185, 129, 0.1); color: var(--success); }
+.doc-nota_venta { background: rgba(245, 158, 11, 0.1); color: var(--warning); }
+.doc-ticket { background: rgba(100, 116, 139, 0.1); color: var(--secondary); }

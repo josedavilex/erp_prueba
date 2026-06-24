@@ -1,0 +1,38 @@
+/* ========================================
+   INVENTORY STYLES
+   ======================================== */
+
+.stock-low {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+.stock-ok {
+    color: var(--success);
+    font-weight: 600;
+}
+
+.stock-warning {
+    color: var(--warning);
+    font-weight: 600;
+}
+
+.value-cell {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 0.9375rem;
+    font-family: inherit;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}

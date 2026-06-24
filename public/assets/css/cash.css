@@ -1,0 +1,63 @@
+/* ========================================
+   CASH STYLES
+   ======================================== */
+
+.cash-status {
+    margin-bottom: 1.5rem;
+}
+
+.status-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+}
+
+.status-closed {
+    background: linear-gradient(135deg, #64748b, #475569);
+    color: white;
+}
+
+.status-open {
+    background: linear-gradient(135deg, var(--success), #059669);
+    color: white;
+}
+
+.status-icon {
+    font-size: 3rem;
+}
+
+.status-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.status-info p {
+    opacity: 0.9;
+}
+
+.close-summary {
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.close-summary .summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.close-summary .summary-row:last-child {
+    border-bottom: none;
+}
+
+.close-summary .highlight {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.125rem;
+}
